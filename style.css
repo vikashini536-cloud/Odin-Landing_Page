@@ -1,0 +1,158 @@
+header{
+    background-color: #1f2937;
+    
+    display:flex;
+    justify-content: space-around;
+}
+.primary-navigation ul{
+    list-style: none;
+    margin: 0;
+    padding:0;
+    display: flex;
+    gap: 20px;
+}
+.primary-navigation a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.logo{
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+
+}
+
+body{
+    margin: 0;
+    max-inline-size: auto;
+    
+}
+
+.first-para{
+    background-color: #1f2937;
+    padding: 90px 30px;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.first-flex h1{
+    color: white;
+    font-weight: 900;
+    font-size: 48px;
+}
+.st{
+    color: white;
+    font-size: 18px;
+}
+.place{
+    color: #e5e7eb;
+    padding: 45px 50px ;
+    margin-inline-end: 10px;
+    
+    background-color: #404144;
+}
+
+button{
+    background-color: #3882f6;
+    color: white;
+    border-radius: 5px;
+    border: solid 2px white;
+    width: 80px;
+}
+
+.some{
+    text-align: center;
+    font-weight: bold;
+}
+
+.second-part{
+    margin-block-end: 100px;
+}
+
+.item{
+    height: 110px;
+    width: 110px;
+    border:#3882f6 3px solid;
+    border-radius: 10px;
+    
+    
+    
+}
+.box{
+    text-align: center;
+    width: 150px;
+}
+.box p{
+    font-size: 16px;
+    color: rgb(93, 92, 92);
+    text-align: start;
+    margin-block-start: 8px;
+}
+.container{
+    
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+    
+    
+    
+}
+
+
+
+.quote{
+    background-color: #e5e7eb;
+   
+    padding: 100px 200px;
+    text-align: center;
+}
+
+.quote p{
+    color: #1f2937;
+    font-weight: 300;
+    font-size: 36px;
+    text-align: start;
+    
+}
+
+#author{
+    font-size: 20px;
+    
+    text-align: end;
+}
+
+.cta{
+    background-color: #3882f6;
+    color: white;
+    padding: 0px 100px;
+    text-align: start;
+    margin: 200px;
+    margin-inline: 150px;
+    display: flex;
+    
+    gap: 180px;
+    border-radius: 5px;
+}
+
+.text{
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.sub-text{
+    font-size: 20px;
+}
+
+.click{
+    margin-block-start: 60px;
+    margin-inline-start: 40px;
+}
+
+footer{
+    text-align: center;
+    background-color: #1f2937;
+    color: white;
+    padding: 35px;
+}
